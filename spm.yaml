@@ -1,0 +1,13 @@
+name: "migrate-to-shoehorn"
+scope: "@mattpocock"
+version: "1.0.0"
+description: "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data."
+license: "MIT"
+author: "mattpocock"
+entry: "SKILL.md"
+upstream:
+  repo: "mattpocock/skills"
+  branch: "main"
+  path: "skills/misc/migrate-to-shoehorn"
+  commit: "fe3b143d813e0d9f0b22531e4e4c5f239745d643"
+  url: "https://github.com/mattpocock/skills/tree/main/skills/misc/migrate-to-shoehorn"
